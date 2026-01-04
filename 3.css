@@ -1,0 +1,12 @@
+h1 {
+    color: #1e90ff
+}
+
+h1,
+h3 {
+    text-align: center;
+}
+
+main {
+    background-color: #f4f4f9;
+}
