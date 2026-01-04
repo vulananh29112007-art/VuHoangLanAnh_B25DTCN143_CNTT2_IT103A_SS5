@@ -1,0 +1,63 @@
+.section {
+    background-color: #0284c7;
+    text-align: center;
+    font-size: large;
+    color: aliceblue;
+}
+
+.header{
+    font-weight: bold;
+    font-size: xx-large;
+}
+
+.head{
+    font-style: italic;
+}
+
+header{
+    background-color: azure;
+}
+.introduce {
+    color: #0369a1;
+    font-size: x-large;
+    font-weight: bolder;
+}
+
+.services{
+    color: #0369a1;
+    font-size: x-large;
+    font-weight: bolder;
+}
+
+.notice {
+    color: #0369a1;
+    font-size: x-large;
+    font-weight: bolder;
+}
+
+.warning {
+    color :#b91c1c;
+    font-style: italic;
+}
+
+
+
+.bodys{
+    font-weight: 500;
+}
+
+em{
+    color:#0284c7
+}
+
+.foot{
+    background-color: #0284c7;
+    text-align: center;
+    font-size: xx-large;
+    color: aliceblue;
+    font-weight: bolder;
+}
+
+li.hover:hover {
+    color: #69cbf8;
+}
